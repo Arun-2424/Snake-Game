@@ -40,11 +40,6 @@ pip install pygame
 
 Step 3: Download the Project
 
-Clone the repository:
-
-bash
-git clone https://github.com/your-username/snake-game.git
-
 Step 4: Navigate to the Project Folder
 bash
 cd snake-game
